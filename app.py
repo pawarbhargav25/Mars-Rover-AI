@@ -61,7 +61,7 @@ class UNet(nn.Module):
         return self.out(d1)
 
 
-BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+BASE_DIR = "/content/drive/MyDrive/Mars_Rover_AI"
 MODEL_PATH = os.path.join(BASE_DIR, "models", "mars_rover_unet.pth")
 
 COLORS = np.array([
